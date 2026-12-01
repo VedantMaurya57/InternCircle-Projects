@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Quiz | Vedant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="quiz-container">
+
+        <header class="heading">
+            <p class="tagline">TEST YOUR KNOWLEDGE</p>
+            <h1>Computer Science Quiz 🧠</h1>
+            <p>Challenge yourself and check your knowledge!</p>
+        </header>
+
+        <!-- Quiz Screen -->
+        <section id="quizScreen">
+
+            <div class="quiz-info">
+                <p id="questionNumber">Question 1 of 10</p>
+                <p id="score">Score: 0</p>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Question will appear here</h2>
+
+            <div id="options" class="options-container">
+                <!-- Options will be added using JavaScript -->
+            </div>
+
+            <button id="nextBtn" disabled>
+                Next Question →
+            </button>
+
+        </section>
+
+        <!-- Result Screen -->
+        <section id="resultScreen" class="hidden">
+
+            <div class="result-icon">🏆</div>
+
+            <h2>Quiz Completed!</h2>
+
+            <p>Your Final Score</p>
+
+            <h1 id="finalScore">0 / 10</h1>
+
+            <p id="resultMessage">
+                Great effort!
+            </p>
+
+            <button id="restartBtn">
+                Restart Quiz
+            </button>
+
+        </section>
+
+        <footer>
+            <p>© 2026 Vedant Maurya. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

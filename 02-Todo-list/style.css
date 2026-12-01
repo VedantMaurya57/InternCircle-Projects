@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #DDEBFF, #EDE3FF, #DDF8F5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.todo-container {
+    width: 100%;
+    max-width: 550px;
+    background: #FFFFFF;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(60, 70, 130, 0.12);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #6957E8;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777E9C;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+}
+
+.task-input input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 2px solid #E0DCFF;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.task-input input:focus {
+    border-color: #6957E8;
+}
+
+.task-input button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #6957E8, #9275F5);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.task-input button:hover {
+    transform: translateY(-2px);
+}
+
+.task-info {
+    margin: 25px 0 15px;
+    color: #777E9C;
+    font-size: 14px;
+}
+
+#taskList {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #F5F4FF;
+    padding: 14px;
+    border-radius: 9px;
+    margin-bottom: 12px;
+}
+
+.task-item span {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #29356F;
+}
+
+.task-item.completed span {
+    text-decoration: line-through;
+    color: #9A9BB0;
+}
+
+.task-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #6957E8;
+    cursor: pointer;
+}
+
+.delete-btn {
+    border: none;
+    background: #FFE8EC;
+    color: #E34B69;
+    padding: 7px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #FFD2DC;
+}
+
+.footer-text {
+    text-align: center;
+    color: #9275F5;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .todo-container {
+        padding: 22px;
+    }
+
+    .task-input {
+        flex-direction: column;
+    }
+
+    .task-input button {
+        padding: 14px;
+    }
+}
